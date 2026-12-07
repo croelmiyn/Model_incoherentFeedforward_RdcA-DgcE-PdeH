@@ -1,10 +1,10 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Code for the model of incoherent feedward loop in Chen et al, Cell
-% Reports (2026)
-% Date: 2026/10/27
+% Code for the model of incoherent feedward loop in Chen et al, Cell     
+% Reports (2026)                                                      
+% Date: 2026/10/27 
 % Author: Remy Colin, MPI for Terrrestrial Microbiology, Marburg, Germany
 % Purpose: Reproduce the indicated figures in the Manuscript
-% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% global variable
 
 ae = @(a,e,K) ((a+e+K)-sqrt((a+e+K).^2-4.*a.*e))/2;
